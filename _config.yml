@@ -23,7 +23,7 @@ repository               : "academicpages/academicpages.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "Bridge_Headshot.JPG"
+  avatar           : "Bridge_headshot_final.JPG"
   name             : "Sara Jozer"
   pronouns         : "she/her"
   bio              : "Political Science PhD Candidate"
