@@ -7,4 +7,4 @@ redirect_from:
   - /resume
 ---
 
-Download my CV [here](/files/SJ_Dec_26_CV.pdf).
+Download my CV [here](/files/December_26_CV.pdf).
